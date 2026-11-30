@@ -3,9 +3,9 @@ class Main {
 		Doctor drFreeman = new Doctor("Freeman");//Jack
 
 		Patient chell = new Patient();//AJ
-		chell.name = "Chell";//AJ
-		chell.shotNeeded = "Flu";//AJ
-		chell.approvedForShot = true;//Jack
+		chell.setName("Chell");//AJ
+		chell.setShotNeeded("Flu");//AJ
+		chell.setApprovedForShot(true);//Jack
 		chell.greetDoctor();//Jack
 
 		drFreeman.acquireShot("Flu");//AJ

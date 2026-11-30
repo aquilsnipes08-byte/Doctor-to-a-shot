@@ -1,5 +1,5 @@
 
-public class Shot {
+class Shot {
 	// this doesn't need to be private
 	public int numDoses; //All AJ
 	public String disease;
