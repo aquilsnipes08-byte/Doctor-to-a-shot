@@ -1,7 +1,7 @@
 import java.util.ArrayList;// All Jack
 
 public class Doctor {
-	public String name;
+	private String name;
 	private final ArrayList<Shot> shots = new ArrayList<>(); // Jack
 	private final ArrayList<Patient> patients = new ArrayList<>();
 
@@ -35,5 +35,13 @@ public class Doctor {
 		for (Patient patient : patients) {
 			patient.getShot(this.administerShot(patient.getNeededShot()));
 		}
+	}
+	
+	public String getName() {
+		return name;
+	}
+	
+	public void setName(String name) {
+		this.name = name;
 	}
 }

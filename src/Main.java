@@ -9,7 +9,7 @@ class Main {
 		chell.greetDoctor();//Jack
 
 		drFreeman.acquireShot("Flu");//AJ
-		chell.getShot(drFreeman.administerShot());//Jack
+		chell.getShot(drFreeman.administerShot("Flu"));//Jack
 		chell.waveGoodbye();//Jack
 	}
 }
