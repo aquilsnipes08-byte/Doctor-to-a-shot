@@ -1,5 +1,5 @@
 abstract class Person {
-	private final String name;
+	protected final String name;
 
 	public String getName () {
 		return this.name;
