@@ -1,6 +1,6 @@
 import java.util.ArrayList;// All Jack
 
-public class Doctor extends Person {
+class Doctor extends Person {
 	private final ArrayList<Shot> shots = new ArrayList<>(); // Jack
 	private final ArrayList<Patient> patients = new ArrayList<>();
 
