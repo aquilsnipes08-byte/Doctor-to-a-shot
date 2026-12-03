@@ -1,6 +1,6 @@
 import java.util.ArrayList;// All Jack
 
-public class Doctor {
+public class Doctor extends Person {
 	private String name;
 	private final ArrayList<Shot> shots = new ArrayList<>(); // Jack
 	private final ArrayList<Patient> patients = new ArrayList<>();
@@ -13,7 +13,7 @@ public class Doctor {
 		shots.add(new Shot(type, 5));
 	}
 	
-	public Shot administerShot (String type) {
+	Shot administerShot (String type) {
 		Shot temp = null;
 		for (Shot shot : this.shots) {
 			if (shot.disease.equalsIgnoreCase(type)) {

@@ -1,4 +1,4 @@
- class Patient {
+class Patient extends Person {
 	private String shotNeeded;
 	private String name;
 	private Boolean approvedForShot;
@@ -40,9 +40,9 @@
 		 return name;
 	 }
 
-	 public void setName(String name) {
-		 this.name = name;
-	 }
+	// public void setName(String name) {
+	// 	this.name = name;
+	// }
 
 	 public Boolean getApprovedForShot() {
 		 return approvedForShot;
