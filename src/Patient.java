@@ -28,13 +28,13 @@ class Patient extends Person {
 	}//AJ
 
 
-	 public String getShotNeeded() {
-		 return shotNeeded;
-	 }
+	public String getShotNeeded() {
+		return shotNeeded;
+	}
 
-	 public void setShotNeeded(String shotNeeded) {
-		 this.shotNeeded = shotNeeded;
-	 }
+	public void setShotNeeded(String shotNeeded) {
+		this.shotNeeded = shotNeeded;
+	}
 
 	 public String getName() {
 		 return name;
@@ -51,4 +51,4 @@ class Patient extends Person {
 	 public void setApprovedForShot(Boolean approvedForShot) {
 		 this.approvedForShot = approvedForShot;
 	 }
- }
+}
