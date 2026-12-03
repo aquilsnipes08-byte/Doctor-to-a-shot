@@ -51,4 +51,8 @@ class Patient extends Person {
 	 public void setApprovedForShot(Boolean approvedForShot) {
 		 this.approvedForShot = approvedForShot;
 	 }
+
+	 Patient(String name) {
+		super(name);
+	 }
 }

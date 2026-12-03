@@ -28,5 +28,7 @@ class Shot {
 	}
 	public void getsInjected() {
 		System.out.println(numDoses + " The right amount for all patients!");
+
+
 	}
 }
