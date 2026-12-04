@@ -2,6 +2,6 @@ param(
 	[string] $mode
 )
 
-cd ./bin
+Set-Location ./bin
 java Main $mode
-cd ..
+Set-Location ..
