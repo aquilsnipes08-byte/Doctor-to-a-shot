@@ -1,11 +1,11 @@
 abstract class Person {
 	protected final String name;
 
-	public String getName () {
+	String getName () {
 		return this.name;
 	}
 
-	public Person (String name) {
+	Person (String name) {
 		this.name = name;
 	}
 }
