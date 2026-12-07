@@ -12,7 +12,7 @@ class Main {
 		chell.setShotNeeded("Flu");//AJ
 		chell.setApprovedForShot(true);//Jack
 		chell.greetDoctor();//Jack
-		
+
 		Doctor drFreeman = new Doctor("Freeman");//Jack
 		drFreeman.assignPatient(chell);
 
@@ -20,7 +20,10 @@ class Main {
 		chell.getShot(drFreeman.administerShot("Flu"));//Jack
 		chell.waveGoodbye();//Jack
 
-		System.out.println(drFreeman.toString());
+		System.out.println(drFreeman);
+
+		Shot fluShot = new Shot("FLU", 5);
+		System.out.println(fluShot);
 	}
 
 	public static void debugPrint (Object obj) {

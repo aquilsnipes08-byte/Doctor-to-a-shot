@@ -28,7 +28,9 @@ class Shot {
 	}
 	public void getsInjected() {
 		System.out.println(numDoses + " The right amount for all patients!");
-
-
 	}
+public String toString() {
+		return " Shot for " + disease + " with " + numDoses + " Doses ";
+}
+
 }
