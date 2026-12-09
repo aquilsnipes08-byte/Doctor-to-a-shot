@@ -2,8 +2,6 @@ class Patient extends Person {
 	private String shotNeeded;
 	private Boolean approvedForShot;
 
-
-
 	void greetDoctor() {
 		System.out.println(getName() + " Please come to the doctor");
 	}
@@ -24,7 +22,7 @@ class Patient extends Person {
 	
 	void waveGoodbye() {
 		System.out.println(getName() + " Have a good day! ");
-	}//AJ
+	} //AJ
 
 
 	public String getShotNeeded() {
@@ -39,15 +37,15 @@ class Patient extends Person {
 	// 	this.name = name;
 	// }
 
-	 public Boolean getApprovedForShot() {
-		 return approvedForShot;
-	 }
+	public Boolean getApprovedForShot() {
+		return approvedForShot;
+	}
 
-	 public void setApprovedForShot(Boolean approvedForShot) {
-		 this.approvedForShot = approvedForShot;
-	 }
+	public void setApprovedForShot(Boolean approvedForShot) {
+		this.approvedForShot = approvedForShot;
+	}
 
-	 Patient(String name) {
+	Patient(String name) {
 		super(name);
-	 }
+	}
 }
